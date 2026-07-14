@@ -1,0 +1,5 @@
+python-telegram-bot==20.7
+selenium==4.15.2
+requests==2.31.0
+fake-useragent==1.4.0
+fpdf==1.7.2
